@@ -1,0 +1,6 @@
+model,MAE,RMSE,MAPE,MedAE,R2,Bias
+1 Rate-per-mile baseline,148.91,645.59,6.49,70.11,0.82,-63.96
+2 Ridge (log target),145.73,642.86,6.1,61.26,0.82,-30.32
+"3 LightGBM all features (L1, rate/mile)",135.73,640.78,5.63,49.03,0.82,-30.08
+4 Two-stage level model,105.17,632.37,4.46,34.28,0.83,-30.76
+5 Two-stage + lane history (final),104.29,632.1,4.42,33.63,0.83,-31.0

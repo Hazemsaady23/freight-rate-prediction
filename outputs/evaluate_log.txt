@@ -1,0 +1,19 @@
+                                            MAE    RMSE  MAPE  MedAE    R2   Bias
+model                                                                            
+1 Rate-per-mile baseline                 148.91  645.59  6.49  70.11  0.82 -63.96
+2 Ridge (log target)                     145.73  642.86  6.10  61.26  0.82 -30.32
+3 LightGBM all features (L1, rate/mile)  135.73  640.78  5.63  49.03  0.82 -30.08
+4 Two-stage level model (final)          105.17  632.37  4.46  34.28  0.83 -30.76
+               n     MAE  MAPE
+equipment                     
+Dry Van    21693  104.84  4.29
+Flatbed     6949   99.23  4.90
+Reefer      9676  110.17  4.51
+                  n     MAE  MAPE
+band                             
+(0, 250]       2177   22.15  4.61
+(1000, 1500]   7184  115.93  4.06
+(1500, 2000]   4830  196.51  4.49
+(2000, 5000]   6047  183.57  4.41
+(250, 500]     6104   40.58  4.70
+(500, 1000]   11976   70.30  4.56
